@@ -31,7 +31,7 @@ module Appear
   end
 
   # This module contains Terminal service implementations. So far, we're only
-  # concerned with Mac usrs, so you can look at {MacTerminal} to read the
+  # concerned with Mac users, so you can look at {MacTerminal} to read the
   # interface.
   module Terminal
     # Base class for mac terminal support

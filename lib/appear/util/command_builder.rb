@@ -85,7 +85,7 @@ module Appear
       #
       # @example eg, vagrant
       #   v_up = CommandBuilder.new('vagrant').flags(:root => pwd).subcommand('up') do |up|
-      #     up.flags(:provider => :virtualbox', 'no-provision' => true).args('apollo')
+      #     up.flags(:provider => 'virtualbox', 'no-provision' => true).args('apollo')
       #   end
       def subcommand(name, opts = {})
         # use our options as the defaults

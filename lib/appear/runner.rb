@@ -19,7 +19,7 @@ module Appear
   class Runner < Service
     # Run a command. Throws an exception if the command fails. Command can
     # either be a string, or an array of command name and parameters.
-    # Returns the combinded STDERR and STDOUT of the command.
+    # Returns the combined STDERR and STDOUT of the command.
     #
     # @param command [String, Array] command to run, as an argv array, or as a
     #   sh command string.
@@ -27,7 +27,7 @@ module Appear
     # @option opts [Boolean] :allow_failure (false) permit running the command
     #   to fail. Do not raise an ExecutionFailure error.
     #
-    # @raise [ExecutionFailure] if the command exists non-zero
+    # @raise [ExecutionFailure] if the command exits non-zero
     #
     # @return [String]
     def run(command, opts = {})

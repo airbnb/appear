@@ -24,7 +24,7 @@ module Appear
     # `export NVIM_LISTEN_ADDRESS="$HOME/.vim/sockets/vim-zsh-$$.sock"`
     # this opens a separate nvim socket for each new Zsh shell. You'll still
     # get nvims trying to open the same socket if you use ctrl-z and fg and
-    # stuff to manage 'em, but overall this solves needing command a bunch of
+    # stuff to manage 'em, but overall this solves needing to command a bunch of
     # different things.
     class Nvim < Service
       # the `neovim-remote` command name

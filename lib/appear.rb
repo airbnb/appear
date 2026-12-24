@@ -28,7 +28,7 @@ module Appear
 
   # Build a command string that will execute `appear` with the given config and
   # arguments. If `appear` is in your PATH, we will use that binary. Otherwise,
-  # we will call the script in ./bin/ folder near this library, which has a
+  # we will call the script in the ./bin/ folder near this library, which has a
   # #!/usr/bin/env ruby shbang.
   #
   # You may optionally need to prepend "PATH=#{ENV['PATH']} " to the command if

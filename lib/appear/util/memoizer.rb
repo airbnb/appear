@@ -14,7 +14,7 @@ module Appear
     #
     #     def foo(a, b)
     #       @memo.call(a, b) do
-    #         expensive_computaion(a, b)
+    #         expensive_computation(a, b)
     #       end
     #     end
     #   end
